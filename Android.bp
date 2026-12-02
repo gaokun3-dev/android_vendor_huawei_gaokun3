@@ -1,0 +1,29 @@
+//
+// Automatically generated file. DO NOT MODIFY
+//
+
+soong_namespace {
+}
+
+cc_prebuilt_library_shared {
+    name: "libhw_histen_processing",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libhw_histen_processing.so",
+            ],
+            shared_libs: [
+                "libm",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
