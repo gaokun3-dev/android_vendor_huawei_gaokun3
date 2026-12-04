@@ -6,6 +6,10 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/huawei/gaokun3
 
 PRODUCT_COPY_FILES += \
+    vendor/huawei/gaokun3/proprietary/vendor/etc/gaokun3-face/minifas_v1se_40_a16w8_v68.bin:$(TARGET_COPY_OUT_VENDOR)/etc/gaokun3-face/minifas_v1se_40_a16w8_v68.bin \
+    vendor/huawei/gaokun3/proprietary/vendor/etc/gaokun3-face/minifas_v2_27_a16w8_v68.bin:$(TARGET_COPY_OUT_VENDOR)/etc/gaokun3-face/minifas_v2_27_a16w8_v68.bin \
+    vendor/huawei/gaokun3/proprietary/vendor/etc/gaokun3-face/scrfd_10g_320_a8w8_v68.bin:$(TARGET_COPY_OUT_VENDOR)/etc/gaokun3-face/scrfd_10g_320_a8w8_v68.bin \
+    vendor/huawei/gaokun3/proprietary/vendor/etc/gaokun3-face/w600k_r50_a8w8_v68.bin:$(TARGET_COPY_OUT_VENDOR)/etc/gaokun3-face/w600k_r50_a8w8_v68.bin \
     vendor/huawei/gaokun3/proprietary/vendor/etc/gk3denoise/dfn3_v2_cal2_x8_a16w8_v68.bin:$(TARGET_COPY_OUT_VENDOR)/etc/gk3denoise/dfn3_v2_cal2_x8_a16w8_v68.bin \
     vendor/huawei/gaokun3/proprietary/vendor/etc/hexagonrpcd-root/dsp/sdsp/RSCS.bin:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/dsp/sdsp/RSCS.bin \
     vendor/huawei/gaokun3/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/8280_qrd_sh3001_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/8280_qrd_sh3001_0.json \
